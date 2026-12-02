@@ -1,6 +1,6 @@
 {
-  "name": "@scorton/cli",
-  "version": "0.1.0",
+  "name": "scortonjs-cli",
+  "version": "0.1.1",
   "description": "ScortonJS CLI with Python providers (MVP)",
   "type": "module",
   "bin": {
@@ -12,16 +12,56 @@
     "build:napi": "cd ../rust-core/crates/scorton-napi && npm run build",
     "build:all": "npm run build:rust && npm run build:napi && npm run build",
     "dev": "node --loader ts-node/esm src/index.ts",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
   },
   "dependencies": {
     "commander": "^12.1.0",
-    "zod": "^3.23.8",
-    "@scorton/rust-core": "0.1.0"
+    "zod": "^3.23.8"
   },
   "devDependencies": {
     "ts-node": "^10.9.1",
     "typescript": "^5.6.3",
     "@types/node": "^22.7.4"
-  }
+  },
+  "peerDependencies": {
+    "@scorton/rust-core": "*"
+  },
+  "peerDependenciesMeta": {
+    "@scorton/rust-core": {
+      "optional": true
+    }
+  },
+  "optionalDependencies": {
+    "@scorton/rust-core-darwin-arm64": "*",
+    "@scorton/rust-core-darwin-x64": "*",
+    "@scorton/rust-core-linux-x64-gnu": "*",
+    "@scorton/rust-core-win32-x64-msvc": "*"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "keywords": [
+    "security",
+    "audit",
+    "cli",
+    "cybersecurity",
+    "scorton",
+    "compliance",
+    "dora",
+    "nis2",
+    "security-scanning"
+  ],
+  "author": "ScortonJS Team",
+  "license": "MIT",
+  "preferGlobal": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scorton/scortonjs.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/scorton/scortonjs/issues"
+  },
+  "homepage": "https://github.com/scorton/scortonjs/tree/main/packages/cli#readme"
 }

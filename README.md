@@ -1,6 +1,6 @@
 # ScortonJS 🛡️
 
-[![CI/CD](https://github.com/scortonjs/scortonjs/workflows/CI/CD/badge.svg)](https://github.com/scortonjs/scortonjs/actions)
+[![CI/CD](https://github.com/scorton/scortonjs/workflows/CI/CD/badge.svg)](https://github.com/scorton/scortonjs/actions)
 [![PyPI version](https://badge.fury.io/py/scortonjs.svg)](https://badge.fury.io/py/scortonjs)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -45,14 +45,14 @@ pip install scortonjs
 
 #### Option 2: From Source
 ```bash
-git clone https://github.com/scortonjs/scortonjs.git
+git clone https://github.com/scorton/scortonjs.git
 cd scortonjs
 pip install -e .
 ```
 
 #### Option 3: Development Setup
 ```bash
-git clone https://github.com/scortonjs/scortonjs.git
+git clone https://github.com/scorton/scortonjs.git
 cd scortonjs
 python -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
@@ -248,7 +248,7 @@ pytest tests/test_scorton.py::TestScortonClient -v
 ### Development Setup
 ```bash
 # Clone repository
-git clone https://github.com/scortonjs/scortonjs.git
+git clone https://github.com/scorton/scortonjs.git
 cd scortonjs
 
 # Set up Python environment
@@ -334,8 +334,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 - **Documentation**: [docs.scortonjs.com](https://docs.scorton.com)
-- **Issues**: [GitHub Issues](https://github.com/scortonjs/scortonjs/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/scortonjs/scortonjs/discussions)
+- **Issues**: [GitHub Issues](https://github.com/scorton/scortonjs/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/scorton/scortonjs/discussions)
 - **Email**: team@scorton.tech
 
 ---

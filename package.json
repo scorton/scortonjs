@@ -32,8 +32,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/scortonjs/scortonjs.git"
+    "url": "git+https://github.com/scorton/scortonjs.git"
   },
+  "bugs": {
+    "url": "https://github.com/scorton/scortonjs/issues"
+  },
+  "homepage": "https://github.com/scorton/scortonjs#readme",
   "engines": {
     "node": ">=14.0.0",
     "python": ">=3.7.0",

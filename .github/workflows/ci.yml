@@ -218,7 +218,7 @@ jobs:
         run: npm ci --ignore-scripts
 
       - name: Run TypeScript build
-        run: npm run build --workspace @scorton/cli
+        run: npm run build --workspace scortonjs-cli
 
       - name: Smoke-test CLI
         run: node packages/cli/bin/scorton.mjs --help

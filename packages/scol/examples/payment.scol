@@ -1,0 +1,7 @@
+review Payment
+input verified delegated low_value dual_approval
+require verified and delegated
+permit low_value or dual_approval
+set record = verified
+ensure low_value or dual_approval
+prove record and delegated

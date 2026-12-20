@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scorton-scol"
+version = "0.1.0"
+description = "Finite contract checker for Scorton Control Language"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+scol = "scol:main"
+
+[tool.setuptools]
+py-modules = ["scol"]
